@@ -669,19 +669,19 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 0}
+    m_TransformParent: {fileID: 427267342}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: c35d2ca3d348b254ea4a22d94112d9a0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -12.67
+      value: -2.582098
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c35d2ca3d348b254ea4a22d94112d9a0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: -3.9755228
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c35d2ca3d348b254ea4a22d94112d9a0, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -7.78
+      value: -2.6672325
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c35d2ca3d348b254ea4a22d94112d9a0, type: 3}
       propertyPath: m_LocalRotation.w
@@ -689,15 +689,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c35d2ca3d348b254ea4a22d94112d9a0, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c35d2ca3d348b254ea4a22d94112d9a0, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c35d2ca3d348b254ea4a22d94112d9a0, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: c35d2ca3d348b254ea4a22d94112d9a0, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -1263,6 +1263,7 @@ Transform:
   m_Children:
   - {fileID: 2134100234}
   - {fileID: 1189465186}
+  - {fileID: 247027731}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &436755067
@@ -5052,4 +5053,3 @@ SceneRoots:
   - {fileID: 2026976520}
   - {fileID: 1980216033}
   - {fileID: 427267342}
-  - {fileID: 247027730}
